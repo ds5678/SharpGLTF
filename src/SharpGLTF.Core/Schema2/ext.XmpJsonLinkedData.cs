@@ -19,7 +19,7 @@ namespace SharpGLTF.Schema2
         
         public IReadOnlyList<XMPJSONLD> JsonPackets => _packets;
 
-        #if NET6_0_OR_GREATER
+        #if NET6_0
         [DynamicDependency(DynamicallyAccessedMemberTypes.All, typeof(System.Text.Json.Nodes.JsonArray))]
         [DynamicDependency(DynamicallyAccessedMemberTypes.All, typeof(System.Text.Json.Nodes.JsonValue))]
         [DynamicDependency(DynamicallyAccessedMemberTypes.All, typeof(System.Text.Json.Nodes.JsonObject))]
